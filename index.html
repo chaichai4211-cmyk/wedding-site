@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Derick & Kim</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      color: #2c3e50;
+      text-align: center;
+      scroll-behavior: smooth;
+      padding-top: 70px;
+    }
+
+    section {
+      position: relative;
+      padding: 80px 20px;
+    }
+
+    /* NAVBAR RIGHT */
+    .navbar {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 100%;
+      display: flex;
+      justify-content: flex-end;
+      gap: 30px;
+      padding: 15px 40px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+      z-index: 999;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: #1f3a5f;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .navbar a:hover {
+      color: #3b5b8a;
+      transform: translateY(-2px);
+    }
+
+    /* BACKGROUNDS */
+    .hero { background: url("1.jpg") center/cover no-repeat; }
+    .story { background: url("2.jpg") center/cover no-repeat; }
+    .countdown { background: url("3.jpg") center/cover no-repeat; }
+    .rsvp-section { background: url("4.jpg") center/cover no-repeat; }
+
+    /* OVERLAY */
+    section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255,255,255,0.45);
+    }
+
+    section > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* HERO */
+    .top-text {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .names {
+      font-family: 'Great Vibes', cursive;
+      font-size: 70px;
+    }
+
+    .btn {
+      background: #3b5b8a;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    .btn:hover {
+      background: #2c4366;
+    }
+
+    .hero-buttons {
+      margin-top: 20px;
+    }
+
+    /* STORY */
+    .story-content {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .story-text {
+      max-width: 500px;
+      text-align: left;
+    }
+
+    .story h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 45px;
+    }
+
+    .photos img {
+      width: 220px;
+      border: 8px solid rgb(9, 35, 74);
+      transform: rotate(-5deg);
+      animation: float 3s ease-in-out infinite;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    /* COUNTDOWN */
+    .card {
+      background: rgba(255,255,255,0.85);
+      padding: 25px;
+      border-radius: 15px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .timer {
+      font-size: 60px;
+    }
+
+    .labels {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    /* RSVP */
+    .qr {
+      width: 150px;
+    }
+
+    /* MUSIC */
+    .music-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #a7c7e7;
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+    }
+
+    /* ANIMATION */
+    @keyframes float {
+      0%,100% { transform: translateY(0) rotate(-5deg); }
+      50% { transform: translateY(-10px) rotate(-5deg); }
+    }
+
+    @media (max-width: 600px) {
+      .names { font-size: 40px; }
+      .story-content { flex-direction: column; }
+      .navbar { justify-content: center; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="Our Wedding.html">Our Wedding</a>
+  <a href="Others.html">Others</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="top-text">
+    <div>August 16, 2026</div>
+    <div>Avire Towers, Quezon City</div>
+  </div>
+
+  <h1 class="names">Derick & Kim</h1>
+  <p>are saying “I do”</p>
+
+  <div class="hero-buttons">
+    <a href="#rsvp"><button class="btn">R.S.V.P.</button></a>
+    <a href="Our Wedding.html"><button class="btn">Our Wedding</button></a>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="story-content">
+    <div class="story-text">
+      <h2>Our Story</h2>
+      <p>Every love story has its spark—and ours started with two people in the right place at the right time.</p>
+      <p>Since then, we’ve shared laughter, a few happy tears, countless inside jokes, and a daily choice to grow together.</p>
+      <p>Now we’re finally leveling up to husband and wife!</p>
+      <p>We’d love for you to join us as we celebrate this big day.</p>
+      <p>Your presence will make our celebration complete!</p>
+    </div>
+
+    <div class="photos">
+      <img src="D&K.PNG">
+    </div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="countdown" id="countdown">
+  <div class="card">
+    <h1 style="font-family:'Great Vibes'; font-size:45px; margin-bottom:20px;">
+      Before the Big Day
+    </h1>
+
+    <div class="timer" id="timer">Loading...</div>
+
+    <div class="labels">
+      <div>DAYS</div>
+      <div>HOURS</div>
+      <div>MINUTES</div>
+      <div>SECONDS</div>
+    </div>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section class="rsvp-section" id="rsvp">
+  <div class="card">
+    <h1 style="font-family:'Great Vibes';">R.S.V.P</h1>
+
+    <div style="display:flex; justify-content:center; gap:40px; flex-wrap:wrap;">
+      <div>
+        <p>Scan the QR code</p>
+        <img src="RSVP.jpg" class="qr">
+      </div>
+
+      <div>
+        <p>or click here</p>
+        <a href="https://easyrsvp.net/e/VkcHpjW5SSfY8Zs4QCLa" target="_blank">
+          <button class="btn">RSVP Now</button>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MUSIC (FIXED) -->
+<button class="music-btn" onclick="playMusic()">▶ </button>
+
+<audio id="bgm" loop>
+  <source src="nct.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playMusic() {
+  const audio = document.getElementById("bgm");
+  audio.play().catch(err => {
+    console.log("Audio blocked:", err);
+    alert("Click again or interact with the page first to play music.");
+  });
+}
+
+const weddingDate = new Date("August 16, 2026").getTime();
+
+setInterval(() => {
+  const now = new Date().getTime();
+  const gap = weddingDate - now;
+
+  const d = Math.floor(gap / (1000 * 60 * 60 * 24));
+  const h = Math.floor((gap / (1000 * 60 * 60)) % 24);
+  const m = Math.floor((gap / (1000 * 60)) % 60);
+  const s = Math.floor((gap / 1000) % 60);
+
+  document.getElementById("timer").innerHTML =
+    `${d} : ${h} : ${m} : ${s}`;
+}, 1000);
+</script>
+
+</body>
+</html>
